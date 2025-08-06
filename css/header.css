@@ -1,0 +1,30 @@
+.header-bosh{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+    margin-top: 20px;
+    
+}
+.tugma1{
+    color: black;
+    background-color: white;
+    width: 149px;
+    height: 47px;
+    border-radius: 8px;
+    border: 2px solid rgb(179, 171, 171);
+    &:hover{
+        color: red;
+        
+        border: 2px solid red;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+}
+.hormang-brat{
+    border: 2px solid white;
+    width: 1300px;
+    height: 100px;
+    background-color: white;
+}
+
